@@ -13,7 +13,8 @@ body {
     font-family: var(--base-family);
 }
 
-img {
+img,
+video {
     display: block;
     max-width: 100%;
     height: auto;
@@ -71,14 +72,20 @@ button:focus-visible {
     text-decoration: none;
 }
 
-.nav-links {
+.site-nav .nav-links {
     display: flex;
+    flex-direction: column;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: flex-start;
+    width: 100%;
     gap: var(--space-4);
     list-style: none;
     padding: 0;
     margin: 0;
+}
+
+.site-nav .nav-links[hidden] {
+    display: none;
 }
 
 .site-header .nav-links a {
@@ -202,7 +209,7 @@ img.category-photo {
 
 
 /* ==============================
-   CAFÉ CATEGORY CARDS
+   HOMEPAGE CATEGORY CARDS
    ============================== */
 
 .cafe-styles {
@@ -261,7 +268,10 @@ img.category-photo {
     text-underline-offset: 4px;
 }
 
-/* Individual cultural accents */
+
+/* ==============================
+   INDIVIDUAL CATEGORY COLORS
+   ============================== */
 
 .american-card {
     --category-color: var(--american-navy);
@@ -306,6 +316,208 @@ img.category-photo {
 
 
 /* ==============================
+   EXPLORE CAFÉS DIRECTORY
+   ============================== */
+
+.directory {
+    padding-block: var(--section-spacing);
+}
+
+.page-intro {
+    margin-bottom: var(--space-8);
+}
+
+.page-intro p {
+    max-width: 60ch;
+}
+
+.directory-section h2 {
+    margin-bottom: var(--space-4);
+}
+
+
+/* ==============================
+   INTERACTIVE FILTER BUTTONS
+   ============================== */
+
+.filter-buttons:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+}
+
+.filter-buttons button {
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--button-background);
+    background-color: var(--primary-background);
+    color: var(--primary-text);
+    font: inherit;
+    cursor: pointer;
+}
+
+.filter-buttons button:hover {
+    background-color: var(--secondary-200);
+}
+
+.filter-buttons button[aria-pressed="true"] {
+    background-color: var(--button-background);
+    color: var(--button-text);
+    font-weight: 600;
+}
+
+.filter-buttons button:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 4px;
+}
+
+#filter-status {
+    margin-bottom: var(--space-6);
+}
+
+
+/* ==============================
+   CAFÉ DIRECTORY CARDS
+   ============================== */
+
+.cafe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+}
+
+.cafe-card {
+    background-color: var(--card-background);
+    color: var(--card-text);
+    border: 1px solid var(--card-border);
+    border-top: 4px solid var(--category-color);
+    overflow: hidden;
+    min-width: 0;
+}
+
+.cafe-card:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+}
+
+.cafe-photo {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.cafe-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: var(--space-2);
+    padding: var(--space-4);
+}
+
+.category-label {
+    font-size: var(--text-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--action);
+}
+
+.cafe-card h3 {
+    font-family: var(--headings-family);
+    font-size: var(--text-size-xl);
+    margin: var(--space-2) 0;
+}
+
+.cafe-card p {
+    margin: 0;
+}
+
+.cafe-location {
+    font-weight: 600;
+}
+
+.cafe-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    margin-top: auto;
+    padding-top: var(--space-4);
+}
+
+.cafe-links a {
+    color: var(--action);
+    text-underline-offset: 3px;
+}
+
+.cafe-links a:hover {
+    color: var(--action-hover);
+}
+
+
+/* ==============================
+   ABOUT PAGE
+   ============================== */
+
+.about-section {
+    margin-block: var(--section-spacing);
+}
+
+.about-section p,
+.about-section li {
+    max-width: 65ch;
+}
+
+.about-section li {
+    margin-bottom: var(--space-3);
+}
+
+.about-categories {
+    padding-left: var(--space-6);
+}
+
+
+/* ==============================
+   RESPONSIVE VIDEO
+   ============================== */
+
+.culture-video {
+    margin-block: var(--section-spacing);
+}
+
+.culture-video figure {
+    margin: var(--space-6) 0;
+    max-width: 850px;
+}
+
+/* Reusable video aspect ratios */
+
+.video-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.video-wrapper.ratio-4-3 {
+    aspect-ratio: 4 / 3;
+}
+
+.video-wrapper.ratio-9-16 {
+    aspect-ratio: 9 / 16;
+}
+
+.video-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.culture-video figcaption {
+    margin-top: var(--space-3);
+    font-size: var(--text-size-sm);
+}
+
+
+/* ==============================
    FOOTER
    ============================== */
 
@@ -345,12 +557,22 @@ img.category-photo {
         flex-wrap: nowrap;
     }
 
+    .site-nav .nav-links {
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+    }
+
     .hero {
         grid-template-columns: 2fr 3fr;
         gap: var(--space-8);
     }
 
     .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cafe-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -374,6 +596,10 @@ img.category-photo {
 
     .cafe-styles {
         padding-block: var(--space-12);
+    }
+
+    .cafe-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
 }
