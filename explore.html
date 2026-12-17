@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Cafés | NYC Café Guide</title>
+
+    <link rel="stylesheet" href="tokens.css">
+    <link rel="stylesheet" href="style.css?v=3">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Main navigation">
+
+            <a class="site-title" href="index.html">
+                nyc café guide.
+            </a>
+
+            <button class="menu-toggle" type="button"
+                aria-expanded="false"
+                aria-controls="nav-links" hidden>
+                Menu
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="explore.html" aria-current="page">
+                        Explore Cafés
+                    </a>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content" class="container directory" tabindex="-1">
+
+        <!-- Page introduction -->
+
+        <section class="page-intro">
+
+            <h1>Let's explore NYC, one cup at a time!</h1>
+
+            <p>
+                From neighborhood coffee shops to elegant Parisian cafés
+                and colorful dessert spots, New York City has so much
+                to discover. Find your next favorite spot!
+            </p>
+
+        </section>
+
+        <!-- Interactive category filter -->
+
+        <section class="directory-section" aria-labelledby="directory-heading">
+
+            <h2 id="directory-heading">Find your café</h2>
+
+            <div class="filter-buttons" id="cafe-filters"
+                role="group" aria-label="Filter cafés by category" hidden>
+
+                <button type="button" data-filter="all"
+                    aria-pressed="true">All Cafés</button>
+
+                <button type="button" data-filter="american"
+                    aria-pressed="false">American</button>
+
+                <button type="button" data-filter="french"
+                    aria-pressed="false">French</button>
+
+                <button type="button" data-filter="latin"
+                    aria-pressed="false">Latin</button>
+
+                <button type="button" data-filter="kawaii"
+                    aria-pressed="false">Kawaii</button>
+
+            </div>
+
+            <p id="filter-status" role="status">Showing 12 cafés</p>
+
+            <div class="cafe-grid" id="cafe-grid">
+
+                <!-- AMERICAN CAFÉS -->
+
+                <article class="cafe-card american-card"
+                    data-category="american">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="american.html">
+                            American Cafés
+                        </a>
+
+                        <h3>Joe Coffee</h3>
+
+                        <p class="cafe-location">
+                            Greenwich Village · Manhattan
+                        </p>
+
+                        <p>9 E 13th Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Casual neighborhood coffeehouse.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Espresso and specialty coffee.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://joecoffeecompany.com/"
+                                aria-label="Joe Coffee website">Website</a>
+                            <a href="https://www.instagram.com/joecoffeecompany/"
+                                aria-label="Joe Coffee Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card american-card"
+                    data-category="american">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="american.html">
+                            American Cafés
+                        </a>
+
+                        <h3>Think Coffee</h3>
+
+                        <p class="cafe-location">
+                            Greenwich Village · Manhattan
+                        </p>
+
+                        <p>248 Mercer Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Relaxed, creative, and student-friendly.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Specialty coffee and pastries.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://thinkcoffee.com/"
+                                aria-label="Think Coffee website">Website</a>
+                            <a href="https://www.instagram.com/thinkcoffeenyc/"
+                                aria-label="Think Coffee Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card american-card"
+                    data-category="american">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="american.html">
+                            American Cafés
+                        </a>
+
+                        <h3>Irving Farm</h3>
+
+                        <p class="cafe-location">
+                            Gramercy · Manhattan
+                        </p>
+
+                        <p>71 Irving Place</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Cozy neighborhood coffeehouse.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Locally roasted coffee, cappuccinos, and cold brew.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://irvingfarmcoffee.com/"
+                                aria-label="Irving Farm website">Website</a>
+                            <a href="https://www.instagram.com/irvingfarm/"
+                                aria-label="Irving Farm Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- FRENCH CAFÉS -->
+
+                <article class="cafe-card french-card"
+                    data-category="french">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="french.html">
+                            French Cafés
+                        </a>
+
+                        <h3>Maman</h3>
+
+                        <p class="cafe-location">
+                            SoHo · Manhattan
+                        </p>
+
+                        <p>239 Centre Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Romantic, rustic, and floral.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Croissants, pastries, and quiche.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://mamannyc.com/"
+                                aria-label="Maman website">Website</a>
+                            <a href="https://www.instagram.com/_mamannyc_/"
+                                aria-label="Maman Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card french-card"
+                    data-category="french">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="french.html">
+                            French Cafés
+                        </a>
+
+                        <h3>La Parisienne</h3>
+
+                        <p class="cafe-location">
+                            Financial District · Manhattan
+                        </p>
+
+                        <p>9 Maiden Lane</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Intimate Parisian café.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            French toast, croque monsieur, and café au lait.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://www.laparisiennenyc.com/"
+                                aria-label="La Parisienne website">Website</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card french-card"
+                    data-category="french">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="french.html">
+                            French Cafés
+                        </a>
+
+                        <h3>Angelina Paris</h3>
+
+                        <p class="cafe-location">
+                            Bryant Park · Manhattan
+                        </p>
+
+                        <p>1050 Sixth Avenue</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Elegant Parisian tearoom.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Hot chocolate and Mont-Blanc pastries.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://angelinaparisusa.com/"
+                                aria-label="Angelina Paris website">Website</a>
+                            <a href="https://www.instagram.com/angelinaparisusa/"
+                                aria-label="Angelina Paris Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- LATIN CAFÉS -->
+
+                <article class="cafe-card latin-card"
+                    data-category="latin">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="latin.html">
+                            Latin Cafés
+                        </a>
+
+                        <h3>Café Colmado</h3>
+
+                        <p class="cafe-location">
+                            Lower East Side · Manhattan
+                        </p>
+
+                        <p>286 Broome Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Retro Caribbean décor and Puerto Rican culture.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Coquito latte, espresso, and guava matcha.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://colmadocoffee.com/"
+                                aria-label="Café Colmado website">Website</a>
+                            <a href="https://www.instagram.com/colmadocoffee/"
+                                aria-label="Café Colmado Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card latin-card"
+                    data-category="latin">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="latin.html">
+                            Latin Cafés
+                        </a>
+
+                        <h3>787 Coffee Co.</h3>
+
+                        <p class="cafe-location">
+                            East Village · Manhattan
+                        </p>
+
+                        <p>131 E 7th Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Welcoming Puerto Rican coffeehouse.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Puerto Rican coffee, coquito latte, and quesitos.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://www.787coffee.com/"
+                                aria-label="787 Coffee website">Website</a>
+                            <a href="https://www.instagram.com/787coffee/"
+                                aria-label="787 Coffee Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card latin-card"
+                    data-category="latin">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="latin.html">
+                            Latin Cafés
+                        </a>
+
+                        <h3>Rossa Café</h3>
+
+                        <p class="cafe-location">
+                            Midtown · Manhattan
+                        </p>
+
+                        <p>47 W 30th Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Warm, Mexican-inspired café.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Café de olla, tres leches latte, and conchas.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://www.instagram.com/rossacafenyc/"
+                                aria-label="Rossa Café Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- KAWAII CAFÉS -->
+
+                <article class="cafe-card kawaii-card"
+                    data-category="kawaii">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="kawaii.html">
+                            Kawaii Cafés
+                        </a>
+
+                        <h3>Sweet Cats</h3>
+
+                        <p class="cafe-location">
+                            Union Square · Manhattan
+                        </p>
+
+                        <p>21 E 17th Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Playful pastel décor, plushies, and claw machines.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Bubble tea and character-themed ice cream.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://www.instagram.com/sweetcatscafe/"
+                                aria-label="Sweet Cats Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card kawaii-card"
+                    data-category="kawaii">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="kawaii.html">
+                            Kawaii Cafés
+                        </a>
+
+                        <h3>Sweet Moment</h3>
+
+                        <p class="cafe-location">
+                            Little Italy · Manhattan
+                        </p>
+
+                        <p>106 Mott Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Cozy dessert café with playful drinks.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Character latte art, bingsoo, and cakes.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://www.sweetmomentnyc.com/"
+                                aria-label="Sweet Moment website">Website</a>
+                            <a href="https://www.instagram.com/sweetmomentnyc/"
+                                aria-label="Sweet Moment Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+                <article class="cafe-card kawaii-card"
+                    data-category="kawaii">
+
+                    <div class="cafe-photo photo-placeholder"
+                        aria-hidden="true"></div>
+
+                    <div class="cafe-card-content">
+
+                        <a class="category-label" href="kawaii.html">
+                            Kawaii Cafés
+                        </a>
+
+                        <h3>Cha Cha Matcha</h3>
+
+                        <p class="cafe-location">
+                            NoHo · Manhattan
+                        </p>
+
+                        <p>327 Lafayette Street</p>
+
+                        <p>
+                            <strong>Atmosphere:</strong>
+                            Playful pink and green tropical interiors.
+                        </p>
+
+                        <p>
+                            <strong>Try:</strong>
+                            Strawberry matcha and colorful matcha lattes.
+                        </p>
+
+                        <div class="cafe-links">
+                            <a href="https://chachamatcha.com/"
+                                aria-label="Cha Cha Matcha website">Website</a>
+                            <a href="https://www.instagram.com/chachamatcha/"
+                                aria-label="Cha Cha Matcha Instagram">Instagram</a>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p class="footer-title">nyc café guide.</p>
+            <p>&copy; 2026 Michelle Orengo</p>
+            <a href="about.html">About this project</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
