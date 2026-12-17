@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover unique cafés around New York City based on atmosphere, culture, and personal style.">
+    <title>NYC Café Guide | Home</title>
+    <link rel="stylesheet" href="tokens.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Main navigation">
+            <a class="site-title" href="index.html">NYC Café Guide</a>
+
+            <button class="menu-toggle" type="button"
+                aria-expanded="false" aria-controls="nav-links" hidden>
+                Menu
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="explore.html">Explore Cafés</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- Hero Section -->
+        <section class="hero container">
+            <div class="hero-content">
+                <h1>Find Your Next Favorite NYC Café</h1>
+
+                <p>From cozy neighborhood coffee shops to elegant
+                French cafés and colorful, playful spaces, discover
+                the unique café culture of New York City.</p>
+
+                <div class="hero-buttons">
+                    <a class="button" href="explore.html">Explore Cafés</a>
+                    <a class="button secondary-button" href="about.html">About Us</a>
+                </div>
+            </div>
+
+            <!-- Hero photograph will be added here -->
+
+        </section>
+
+        <!-- Café Categories -->
+        <section class="cafe-styles container" aria-labelledby="styles-heading">
+
+            <h2 id="styles-heading">Explore Café Styles</h2>
+
+            <p>Find a café that matches your mood, interests, and personal style.</p>
+
+            <div class="carousel">
+
+                <div class="category-grid" id="category-grid">
+
+                    <article class="category-card american-card">
+                        <!-- Category photograph -->
+                        <div class="category-content">
+                            <h3>American Cafés</h3>
+                            <p>Classic coffee shops and welcoming neighborhood favorites.</p>
+                            <a class="button" href="american.html">Explore American Cafés</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card french-card">
+                        <!-- Category photograph -->
+                        <div class="category-content">
+                            <h3>French Cafés</h3>
+                            <p>Elegant interiors, delicious pastries, and a little taste of Paris.</p>
+                            <a class="button" href="french.html">Explore French Cafés</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card latin-card">
+                        <!-- Category photograph -->
+                        <div class="category-content">
+                            <h3>Puerto Rican &amp; Latin-Inspired Cafés</h3>
+                            <p>Discover rich coffee traditions, culture, and community.</p>
+                            <a class="button" href="latin.html">Explore Latin Cafés</a>
+                        </div>
+                    </article>
+
+                    <article class="category-card kawaii-card">
+                        <!-- Category photograph -->
+                        <div class="category-content">
+                            <h3>Kawaii Cafés</h3>
+                            <p>Playful interiors, adorable desserts, and colorful drinks.</p>
+                            <a class="button" href="kawaii.html">Explore Kawaii Cafés</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="carousel-controls" hidden>
+                    <button type="button" class="carousel-prev"
+                        aria-label="Previous café styles">&#8592;</button>
+
+                    <button type="button" class="carousel-next"
+                        aria-label="Next café styles">&#8594;</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="call-to-action">
+            <div class="container">
+                <h2>Your Next Café Adventure Starts Here</h2>
+
+                <p>Discover new flavors, unique atmospheres, and hidden
+                gems throughout New York City.</p>
+
+                <a class="button" href="explore.html">Find Your Perfect Café</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>NYC Café Guide</p>
+            <p>&copy; 2026 Michelle Orengo</p>
+            <a href="about.html">About this project</a>
+        </div>
+    </footer>
+
+</body>
+</html>
