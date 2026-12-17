@@ -1,52 +1,70 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover NYC's diverse café culture, one cup at a time.">
     <title>NYC Café Guide | Home</title>
+
     <link rel="stylesheet" href="tokens.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
 
-    <!-- Header and Navigation -->
     <header class="site-header">
         <nav class="site-nav container" aria-label="Main navigation">
-            <a class="site-title" href="index.html">nyc café guide.</a>
+
+            <a class="site-title" href="index.html">
+                nyc café guide.
+            </a>
 
             <button class="menu-toggle" type="button"
-                aria-expanded="false" aria-controls="nav-links" hidden>
+                aria-expanded="false"
+                aria-controls="nav-links" hidden>
                 Menu
             </button>
 
             <ul class="nav-links" id="nav-links">
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="explore.html">Explore Cafés</a></li>
-                <li><a href="about.html">About Us</a></li>
+                <li>
+                    <a href="index.html" aria-current="page">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html">Explore Cafés</a>
+                </li>
+                <li>
+                    <a href="about.html">About Us</a>
+                </li>
             </ul>
+
         </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
 
-        <!-- Hero Section -->
+        <!-- Hero section -->
+
         <section class="hero container">
 
             <div class="hero-content">
+
                 <h1>For the love of coffee &amp; NYC!</h1>
 
-                <p>Different cultures, different flavors, one incredible city.
-                Come discover the cafés that make New York, New York!</p>
+                <p>
+                    Different cultures, different flavors, one incredible city.
+                    Come discover the cafés that make New York, New York!
+                </p>
 
                 <div class="hero-buttons">
-                    <a class="button" href="explore.html">Let's Explore!</a>
+                    <a class="button" href="explore.html">
+                        Let's Explore!
+                    </a>
                 </div>
+
             </div>
 
             <div class="hero-photo photo-placeholder">
@@ -55,17 +73,24 @@
 
         </section>
 
-        <!-- Culture Banner -->
+        <!-- Culture banner -->
+
         <div class="culture-banner">
             <p>A little coffee. A lot of culture.</p>
         </div>
 
-        <!-- Café Categories -->
-        <section class="cafe-styles container" aria-labelledby="styles-heading">
+        <!-- Café categories -->
 
-            <h2 id="styles-heading">There's a café for everyone!</h2>
+        <section class="cafe-styles container"
+            aria-labelledby="styles-heading">
 
-            <p>Find a café that matches your mood and personal style!</p>
+            <h2 id="styles-heading">
+                There's a café for everyone!
+            </h2>
+
+            <p>
+                Find a café that matches your mood and personal style!
+            </p>
 
             <div class="carousel">
 
@@ -73,80 +98,100 @@
 
                     <article class="category-card american-card">
                         <a class="category-link" href="american.html">
-                            <div class="category-photo photo-placeholder"></div>
-                            <div class="category-content">
-                                <h3>American Cafés <span aria-hidden="true">→</span></h3>
+
+                            <div class="category-photo photo-placeholder">
                             </div>
+
+                            <div class="category-content">
+                                <h3>American Cafés</h3>
+                            </div>
+
                         </a>
                     </article>
 
                     <article class="category-card french-card">
                         <a class="category-link" href="french.html">
-                            <div class="category-photo photo-placeholder"></div>
-                            <div class="category-content">
-                                <h3>French Cafés <span aria-hidden="true">→</span></h3>
+
+                            <div class="category-photo photo-placeholder">
                             </div>
+
+                            <div class="category-content">
+                                <h3>French Cafés</h3>
+                            </div>
+
                         </a>
                     </article>
 
                     <article class="category-card latin-card">
                         <a class="category-link" href="latin.html">
-                            <div class="category-photo photo-placeholder"></div>
-                            <div class="category-content">
-                                <h3>Latin Cafés <span aria-hidden="true">→</span></h3>
+
+                            <div class="category-photo photo-placeholder">
                             </div>
+
+                            <div class="category-content">
+                                <h3>Latin Cafés</h3>
+                            </div>
+
                         </a>
                     </article>
 
                     <article class="category-card kawaii-card">
                         <a class="category-link" href="kawaii.html">
-                            <div class="category-photo photo-placeholder"></div>
-                            <div class="category-content">
-                                <h3>Kawaii Cafés <span aria-hidden="true">→</span></h3>
+
+                            <div class="category-photo photo-placeholder">
                             </div>
+
+                            <div class="category-content">
+                                <h3>Kawaii Cafés</h3>
+                            </div>
+
                         </a>
                     </article>
 
                 </div>
 
-                <div class="carousel-controls" hidden>
-                    <button type="button" class="carousel-prev"
-                        aria-label="Previous café styles">&#8592;</button>
-
-                    <button type="button" class="carousel-next"
-                        aria-label="Next café styles">&#8594;</button>
-                </div>
-
             </div>
+
         </section>
 
-        <!-- Culture and Community -->
+        <!-- Community section -->
+
         <section class="call-to-action">
+
             <div class="container">
 
                 <h2>Good coffee brings us together!</h2>
 
-                <p>New York City is a melting pot of cultures, flavors,
-                and traditions. From a Puerto Rican cafecito to a Parisian
-                espresso or a colorful matcha, every cup tells a different
-                story.</p>
+                <p>
+                    New York City is a melting pot of cultures, flavors,
+                    and traditions. From a Puerto Rican cafecito to a
+                    Parisian espresso, or even a smooth matcha for those
+                    who prefer an alternative, every cup tells a
+                    different story.
+                </p>
 
                 <p>Let's discover those stories together!</p>
 
-                <a class="button" href="explore.html">Find Your Perfect Café</a>
+                <a class="button" href="explore.html">
+                    Find Your Perfect Café
+                </a>
 
             </div>
+
         </section>
 
     </main>
 
-    <!-- Footer -->
     <footer class="site-footer">
+
         <div class="container">
-            <p>nyc café guide.</p>
+
+            <p class="footer-title">nyc café guide.</p>
             <p>&copy; 2026 Michelle Orengo</p>
             <a href="about.html">About this project</a>
+
         </div>
+
     </footer>
 
 </body>
