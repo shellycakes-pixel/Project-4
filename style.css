@@ -236,8 +236,8 @@ img.category-photo {
     font-family: var(--headings-family);
     font-size: var(--text-size-lg);
     font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-transform: none;
     white-space: nowrap;
 }
 
