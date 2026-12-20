@@ -3,7 +3,7 @@
 
 ## Project overview and purpose
 
-My project is a local guide called NYC Café Guide. I wanted to create a website about cafés because I enjoy exploring different places in New York City, especially places with unique atmospheres and cultural influences. I like how cafés can have completely different personalities depending on their design, food, drinks, and culture.
+My project is a local guide called nyc café guide I wanted to create a website about cafés because I enjoy exploring different places in New York City, especially places with unique atmospheres and cultural influences. I like how cafés can have completely different personalities depending on their design, food, drinks, and culture.
 
 The purpose of my website is to help people discover cafés that match their interests, whether they want somewhere to relax, study, meet friends, or experience something new. I also want to express my creativity through the design and make something that I would personally enjoy using.
 

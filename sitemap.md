@@ -17,7 +17,7 @@
 
 ### Home
 
-- Introduction to the NYC Café Guide.
+- Introduction to the nyc café guide
 - Hero image and heading: Find Your Next Favorite NYC Café.
 - Explore Cafés and About Us buttons.
 - Clickable café category cards with images.
@@ -58,7 +58,7 @@
 
 ### About
 
-- Purpose of the NYC Café Guide.
+- Purpose of the nyc café guide
 - Information about the creator and her inspiration.
 - Explanation of the different café categories.
 - Content sources and media credits.
