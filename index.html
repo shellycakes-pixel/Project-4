@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +7,7 @@
     <title>NYC Café Guide | Home</title>
 
     <link rel="stylesheet" href="tokens.css">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=5">
     <script src="script.js" defer></script>
 </head>
 
@@ -46,7 +47,7 @@
 
     <main id="main-content" tabindex="-1">
 
-        <!-- Hero section -->
+        <!-- Homepage hero -->
 
         <section class="hero container">
 
@@ -55,8 +56,9 @@
                 <h1>For the love of coffee &amp; NYC!</h1>
 
                 <p>
-                    Different cultures, different flavors, one incredible city.
-                    Come discover the cafés that make New York, New York!
+                    Different cultures, different flavors,
+                    one incredible city. Come discover the cafés
+                    that make New York, New York!
                 </p>
 
                 <div class="hero-buttons">
@@ -67,16 +69,37 @@
 
             </div>
 
-            <div class="hero-photo photo-placeholder">
-                <span>Café photograph coming soon</span>
-            </div>
+            <img class="hero-photo"
+                src="github%20images/hero.jpg"
+                alt="A cup of coffee alongside roasted beans
+                and ground coffee on a rustic wooden table">
 
         </section>
 
-        <!-- Culture banner -->
+        <!-- Animated culture banner -->
 
         <div class="culture-banner">
-            <p>A little coffee. A lot of culture.</p>
+
+            <p class="visually-hidden">
+                A little coffee. A lot of culture.
+            </p>
+
+            <div class="marquee-track" aria-hidden="true">
+
+                <div class="marquee-group">
+                    <span>A little coffee. A lot of culture. ✦</span>
+                    <span>A little coffee. A lot of culture. ✦</span>
+                    <span>A little coffee. A lot of culture. ✦</span>
+                </div>
+
+                <div class="marquee-group">
+                    <span>A little coffee. A lot of culture. ✦</span>
+                    <span>A little coffee. A lot of culture. ✦</span>
+                    <span>A little coffee. A lot of culture. ✦</span>
+                </div>
+
+            </div>
+
         </div>
 
         <!-- Café categories -->
@@ -97,60 +120,84 @@
                 <div class="category-grid" id="category-grid">
 
                     <article class="category-card american-card">
+
                         <a class="category-link" href="american.html">
 
-                            <div class="category-photo photo-placeholder">
-                            </div>
+                            <img class="category-photo"
+                                src="github%20images/american.jpg"
+                                alt="Modern NYC coffee shop with warm wooden furnishings"
+                                loading="lazy">
 
                             <div class="category-content">
                                 <h3>American Cafés</h3>
                             </div>
 
                         </a>
+
                     </article>
 
                     <article class="category-card french-card">
+
                         <a class="category-link" href="french.html">
 
-                            <div class="category-photo photo-placeholder">
-                            </div>
+                            <img class="category-photo"
+                                src="github%20images/french.jpg"
+                                alt="Ornate Parisian restaurant with grand
+                                ceilings and crystal chandeliers"
+                                loading="lazy">
 
                             <div class="category-content">
                                 <h3>French Cafés</h3>
                             </div>
 
                         </a>
+
                     </article>
 
                     <article class="category-card latin-card">
+
                         <a class="category-link" href="latin.html">
 
-                            <div class="category-photo photo-placeholder">
-                            </div>
+                            <img class="category-photo"
+                                src="github%20images/latin.jpg"
+                                alt="Traditional Mexican café de olla
+                                with cinnamon and chocolate"
+                                loading="lazy">
 
                             <div class="category-content">
                                 <h3>Latin Cafés</h3>
                             </div>
 
                         </a>
+
                     </article>
 
                     <article class="category-card kawaii-card">
+
                         <a class="category-link" href="kawaii.html">
 
-                            <div class="category-photo photo-placeholder">
-                            </div>
+                            <img class="category-photo"
+                                src="github%20images/kawaii.jpg"
+                                alt="Playful drinks decorated with colorful
+                                cartoon characters in a Tokyo café"
+                                loading="lazy">
 
                             <div class="category-content">
                                 <h3>Kawaii Cafés</h3>
                             </div>
 
                         </a>
+
                     </article>
 
                 </div>
 
             </div>
+
+            <p class="image-note">
+                Photographs illustrate different café styles.
+                <a href="about.html">Photography credits</a>.
+            </p>
 
         </section>
 
@@ -163,11 +210,11 @@
                 <h2>Good coffee brings us together!</h2>
 
                 <p>
-                    New York City is a melting pot of cultures, flavors,
-                    and traditions. From a Puerto Rican cafecito to a
-                    Parisian espresso, or even a smooth matcha for those
-                    who prefer an alternative, every cup tells a
-                    different story.
+                    New York City is a melting pot of cultures,
+                    flavors, and traditions. From a Puerto Rican
+                    cafecito to a Parisian espresso, or even a smooth
+                    matcha for those who prefer an alternative,
+                    every cup tells a different story.
                 </p>
 
                 <p>Let's discover those stories together!</p>
