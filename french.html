@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +7,7 @@
     <title>French Cafés | NYC Café Guide</title>
 
     <link rel="stylesheet" href="tokens.css">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=8">
     <script src="script.js" defer></script>
 </head>
 
@@ -19,9 +20,7 @@
     <header class="site-header">
         <nav class="site-nav container" aria-label="Main navigation">
 
-            <a class="site-title" href="index.html">
-                nyc café guide
-            </a>
+            <a class="site-title" href="index.html">nyc café guide</a>
 
             <button class="menu-toggle" type="button"
                 aria-expanded="false"
@@ -40,11 +39,9 @@
 
     <main id="main-content" class="container directory" tabindex="-1">
 
-        <!-- Category introduction -->
-
         <section class="page-intro">
 
-            <p><a href="explore.html">Back to all cafés</a></p>
+            <a class="back-link" href="explore.html">Back to all cafés</a>
 
             <h1>French Cafés</h1>
 
@@ -57,132 +54,95 @@
 
         </section>
 
-        <!-- Featured cafés -->
+        <section class="directory-section" aria-labelledby="directory-heading">
 
-        <section aria-labelledby="featured-heading">
-
-            <h2 id="featured-heading">Discover a taste of Paris</h2>
+            <h2 id="directory-heading">Discover a taste of Paris</h2>
 
             <div class="cafe-grid">
 
+                <!-- Maman -->
+
                 <article class="cafe-card french-card">
 
-                    <div class="cafe-photo photo-placeholder"
-                        aria-hidden="true"></div>
+                    <img class="cafe-photo"
+                        src="github%20images/maman.avif"
+                        alt="Maman chocolate chip cookies served on blue floral plates"
+                        loading="lazy">
 
                     <div class="cafe-card-content">
 
                         <h3>Maman</h3>
 
-                        <p class="cafe-location">
-                            SoHo · Manhattan
-                        </p>
+                        <p class="cafe-location">SoHo · Manhattan</p>
 
                         <p>239 Centre Street</p>
 
-                        <p>
-                            <strong>Atmosphere:</strong>
-                            Romantic, rustic, and floral.
-                        </p>
+                        <p><strong>Atmosphere:</strong> Romantic, rustic, and floral.</p>
 
-                        <p>
-                            <strong>Try:</strong>
-                            Croissants, pastries, and quiche.
-                        </p>
+                        <p><strong>Try:</strong> Croissants, pastries, and quiche.</p>
 
                         <div class="cafe-links">
-
-                            <a href="https://mamannyc.com/"
-                                aria-label="Maman website">
-                                Website
-                            </a>
-
-                            <a href="https://www.instagram.com/_mamannyc_/"
-                                aria-label="Maman Instagram">
-                                Instagram
-                            </a>
-
+                            <a href="https://mamannyc.com/" aria-label="Maman website">Website</a>
+                            <a href="https://www.instagram.com/_mamannyc_/" aria-label="Maman Instagram">Instagram</a>
                         </div>
 
                     </div>
 
                 </article>
 
+                <!-- La Parisienne -->
+
                 <article class="cafe-card french-card">
 
-                    <div class="cafe-photo photo-placeholder"
-                        aria-hidden="true"></div>
+                    <img class="cafe-photo"
+                        src="github%20images/la-parisienne.webp"
+                        alt="Coffee, matcha, French pastries, and breakfast at La Parisienne"
+                        loading="lazy">
 
                     <div class="cafe-card-content">
 
                         <h3>La Parisienne</h3>
 
-                        <p class="cafe-location">
-                            Financial District · Manhattan
-                        </p>
+                        <p class="cafe-location">Financial District · Manhattan</p>
 
                         <p>9 Maiden Lane</p>
 
-                        <p>
-                            <strong>Atmosphere:</strong>
-                            Intimate Parisian café.
-                        </p>
+                        <p><strong>Atmosphere:</strong> Intimate Parisian café.</p>
 
-                        <p>
-                            <strong>Try:</strong>
-                            French toast, croque monsieur, and café au lait.
-                        </p>
+                        <p><strong>Try:</strong> French toast, croque monsieur, and café au lait.</p>
 
                         <div class="cafe-links">
-
-                            <a href="https://www.laparisiennenyc.com/"
-                                aria-label="La Parisienne website">
-                                Website
-                            </a>
-
+                            <a href="https://www.laparisiennenyc.com/" aria-label="La Parisienne website">Website</a>
                         </div>
 
                     </div>
 
                 </article>
 
+                <!-- Angelina Paris -->
+
                 <article class="cafe-card french-card">
 
-                    <div class="cafe-photo photo-placeholder"
-                        aria-hidden="true"></div>
+                    <img class="cafe-photo"
+                        src="github%20images/angelina-chocolate.avif"
+                        alt="Angelina Paris hot chocolate served with whipped cream in porcelain cups"
+                        loading="lazy">
 
                     <div class="cafe-card-content">
 
                         <h3>Angelina Paris</h3>
 
-                        <p class="cafe-location">
-                            Bryant Park · Manhattan
-                        </p>
+                        <p class="cafe-location">Bryant Park · Manhattan</p>
 
                         <p>1050 Sixth Avenue</p>
 
-                        <p>
-                            <strong>Atmosphere:</strong>
-                            Elegant Parisian tearoom.
-                        </p>
+                        <p><strong>Atmosphere:</strong> Elegant Parisian tearoom.</p>
 
-                        <p>
-                            <strong>Try:</strong>
-                            Hot chocolate and Mont-Blanc pastries.
-                        </p>
+                        <p><strong>Try:</strong> Hot chocolate and Mont-Blanc pastries.</p>
 
                         <div class="cafe-links">
-
-                            <a href="https://angelinaparisusa.com/"
-                                aria-label="Angelina Paris website">
-                                Website
-                            </a>
-
-                            <a href="https://www.instagram.com/angelinaparisusa/"
-                                aria-label="Angelina Paris Instagram">
-                                Instagram
-                            </a>
-
+                            <a href="https://angelinaparisusa.com/" aria-label="Angelina Paris website">Website</a>
+                            <a href="https://www.instagram.com/angelinaparisusa/" aria-label="Angelina Paris Instagram">Instagram</a>
                         </div>
 
                     </div>
@@ -196,15 +156,11 @@
     </main>
 
     <footer class="site-footer">
-
         <div class="container">
-
             <p class="footer-title">nyc café guide</p>
             <p>&copy; 2026 Michelle Orengo</p>
             <a href="about.html">About this project</a>
-
         </div>
-
     </footer>
 
 </body>
