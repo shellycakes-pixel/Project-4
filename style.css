@@ -67,12 +67,16 @@ button:focus-visible {
     border-bottom: none;
 }
 
-.site-header .site-nav {
+.site-header .site-nav.container {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: var(--space-4);
+    width: 100%;
+    max-width: 1600px;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 4vw, 64px);
     padding-block: var(--space-4);
     background-color: transparent;
 }
@@ -302,7 +306,11 @@ img.category-photo {
    HOMEPAGE CATEGORY CARDS
    ============================== */
 
-.cafe-styles {
+.cafe-styles.container {
+    width: 100%;
+    max-width: 1600px;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 4vw, 64px);
     padding-block: var(--space-8);
 }
 
@@ -332,9 +340,11 @@ img.category-photo {
 
 .category-photo {
     width: 100%;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
     object-fit: cover;
+    object-position: center;
+    border-radius: 0;
     transition: opacity 0.2s ease;
 }
 
@@ -653,7 +663,7 @@ img.category-photo {
 
 @media (min-width: 48rem) {
 
-    .site-header .site-nav {
+    .site-header .site-nav.container {
         flex-wrap: nowrap;
     }
 
@@ -661,6 +671,7 @@ img.category-photo {
         flex-direction: row;
         align-items: center;
         width: auto;
+        gap: var(--space-6);
     }
 
     .hero.container {
@@ -675,6 +686,7 @@ img.category-photo {
 
     .category-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-6);
     }
 
     .cafe-grid {
@@ -689,6 +701,10 @@ img.category-photo {
    ============================== */
 
 @media (min-width: 64rem) {
+
+    .site-nav .nav-links {
+        gap: var(--space-8);
+    }
 
     .hero.container {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
@@ -706,10 +722,15 @@ img.category-photo {
 
     .category-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: var(--space-6);
     }
 
-    .cafe-styles {
+    .cafe-styles.container {
         padding-block: var(--space-12);
+    }
+
+    .category-photo {
+        aspect-ratio: 4 / 3;
     }
 
     .cafe-grid {
