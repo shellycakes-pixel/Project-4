@@ -628,6 +628,57 @@ img.category-photo {
 
 
 /* ==============================
+   LATIN CAFÉ DOCUMENTARY
+   ============================== */
+
+.coffee-documentary {
+    background-color: var(--secondary-200);
+    color: var(--primary-text);
+    text-align: center;
+    padding: clamp(24px, 5vw, 56px);
+    margin-top: 48px;
+    margin-bottom: 32px;
+}
+
+.coffee-documentary h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.coffee-documentary > p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.coffee-video {
+    width: 100%;
+    max-width: 760px;
+    aspect-ratio: 16 / 9;
+    margin: 24px auto;
+    background-color: var(--primary-text);
+}
+
+.coffee-video iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.documentary-credit {
+    font-size: var(--text-size-sm);
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.documentary-credit a {
+    color: var(--action);
+    text-underline-offset: 3px;
+}
+
+
+/* ==============================
    FOOTER
    ============================== */
 
