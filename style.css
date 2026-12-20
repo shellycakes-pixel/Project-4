@@ -217,7 +217,7 @@ img.category-photo {
 .marquee-track {
     display: flex;
     width: max-content;
-    animation: marquee-scroll 24s linear infinite;
+    animation: marquee-scroll 45s linear infinite;
 }
 
 .marquee-group {
@@ -227,14 +227,34 @@ img.category-photo {
 }
 
 .marquee-group span {
-    display: block;
+    display: inline-flex;
+    align-items: center;
     flex-shrink: 0;
-    padding-inline: var(--space-6);
+    gap: var(--space-6);
+    padding-inline: var(--space-3);
     color: var(--primary-background);
     font-family: var(--headings-family);
     font-size: var(--text-size-lg);
-    letter-spacing: 0.08em;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
     white-space: nowrap;
+}
+
+/* Elegant coffee cup icons */
+
+.marquee-group span::after {
+    content: "";
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23F7F5F2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 29 Q12 48 31 48 Q45 48 48 29 Z M48 31 Q60 26 57 36 Q55 43 44 43 M8 51 Q31 59 54 51 M28 22 C14 13 40 13 26 3 M38 22 Q30 15 39 10'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
 }
 
 @keyframes marquee-scroll {
@@ -680,15 +700,19 @@ img.category-photo {
 
     .marquee-group {
         justify-content: center;
+        flex-wrap: wrap;
         width: 100%;
+        gap: var(--space-2);
+        padding-inline: var(--space-4);
     }
 
-    .marquee-group:nth-child(2),
-    .marquee-group span:not(:first-child) {
+    .marquee-group:nth-child(2) {
         display: none;
     }
 
     .marquee-group span {
+        flex-shrink: 1;
+        max-width: 100%;
         white-space: normal;
         text-align: center;
     }
