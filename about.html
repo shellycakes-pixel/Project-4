@@ -1,42 +1,473 @@
-<h4>Homepage photography</h4>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | NYC Café Guide</title>
 
-<ul>
-    <li>
-        Main coffee photograph —
-        <a href="https://www.pexels.com/photo/18680337/">
-            Tarek Shahin, Pexels
-        </a>
-    </li>
-    <li>
-        American Cafés —
-        <a href="https://www.pexels.com/photo/20442908/">
-            Sarah O'Shea, Pexels
-        </a>
-    </li>
-    <li>
-        French Cafés —
-        <a href="https://www.pexels.com/photo/19235961/">
-            Masood Aslami, Pexels
-        </a>
-    </li>
-    <li>
-        Latin Cafés —
-        <a href="https://www.pexels.com/photo/34567213/">
-            Vintage Lenses, Pexels
-        </a>
-    </li>
-    <li>
-        Kawaii Cafés —
-        <a href="https://www.pexels.com/photo/20190299/">
-            Steve McCaul, Pexels
-        </a>
-    </li>
-</ul>
+    <link rel="stylesheet" href="tokens.css">
+    <link rel="stylesheet" href="style.css?v=9">
+    <script src="script.js" defer></script>
+</head>
 
-<p>
-    Homepage photographs illustrate different café styles
-    and are available under the
-    <a href="https://www.pexels.com/license/">
-        Pexels License
-    </a>.
-</p>
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Main navigation">
+
+            <a class="site-title" href="index.html">
+                nyc café guide
+            </a>
+
+            <button class="menu-toggle" type="button"
+                aria-expanded="false"
+                aria-controls="nav-links" hidden>
+                Menu
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore Cafés</a></li>
+                <li><a href="about.html" aria-current="page">About Us</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="main-content" class="container directory" tabindex="-1">
+
+        <!-- About the creator -->
+
+        <section class="page-intro">
+
+            <h1>For the love of coffee, culture &amp; NYC!</h1>
+
+            <h2>Meet the creator</h2>
+
+            <p>
+                Hi! My name is Michelle Orengo, and I'm the creator
+                of nyc café guide.
+            </p>
+
+            <p>
+                One of my favorite things about New York City is how
+                many different cultures we get to experience in one place.
+                I'm passionate about creativity, culture, and discovering
+                places with their own unique personalities.
+            </p>
+
+            <p>
+                As someone who is Puerto Rican, I also wanted to celebrate
+                Latin culture and highlight cafés that bring a little
+                piece of home to New York City.
+            </p>
+
+        </section>
+
+        <!-- Purpose of the project -->
+
+        <section class="about-section">
+
+            <h2>Why NYC Café Guide?</h2>
+
+            <p>
+                I created this guide because I believe coffee has a special
+                way of bringing people together. Every culture has its own
+                traditions, flavors, and ways of enjoying a cup of coffee.
+            </p>
+
+            <p>
+                Whether you're looking for somewhere cozy to relax,
+                a sophisticated spot to visit with friends, or a colorful
+                café that makes you smile, I hope this guide helps you
+                discover something new!
+            </p>
+
+        </section>
+
+        <!-- Café categories -->
+
+        <section class="about-section">
+
+            <h2>Four styles, endless possibilities!</h2>
+
+            <ul class="about-categories">
+
+                <li>
+                    <a href="american.html">American Cafés</a>
+                    — Classic neighborhood coffee shops and specialty coffee.
+                </li>
+
+                <li>
+                    <a href="french.html">French Cafés</a>
+                    — Elegant interiors, pastries, and Parisian charm.
+                </li>
+
+                <li>
+                    <a href="latin.html">
+                        Puerto Rican &amp; Latin-Inspired Cafés
+                    </a>
+                    — Cultural traditions, community, and Latin flavors.
+                </li>
+
+                <li>
+                    <a href="kawaii.html">Kawaii Cafés</a>
+                    — Playful interiors, creative desserts, and colorful drinks.
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- Academic project -->
+
+        <section class="about-section">
+
+            <h2>About this project</h2>
+
+            <p>
+                NYC Café Guide was created for MMP 240 Web Design
+                at Borough of Manhattan Community College in Fall 2026.
+            </p>
+
+            <p>
+                This independent educational project combines my interests
+                in design, coffee, culture, and New York City. The website
+                is designed to help visitors discover cafés based on
+                their atmosphere, interests, and personal style.
+            </p>
+
+            <h3>Design and research inspiration</h3>
+
+            <ul>
+
+                <li>
+                    <a href="https://drinkcolmado.com/">
+                        Café Colmado
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.3rdplacenyc.com/">
+                        3rd Place NYC
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://cremaapp.com/guides/new-york-new-york">
+                        Crema NYC Coffee Guide
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://coffeeshopsnewyork.com/pages/nyc-coffee-shop-map">
+                        NYC Coffee Shop Map
+                    </a>
+                </li>
+
+            </ul>
+
+            <p>
+                Café information was researched using café websites
+                and other online sources. Visitors are encouraged to
+                check individual café websites for current information
+                before visiting.
+            </p>
+
+        </section>
+
+        <!-- Video credits -->
+
+        <section class="about-section" id="video-credits">
+
+            <h2>Video credits</h2>
+
+            <p>
+                Each café category includes an educational video exploring
+                coffee traditions, creativity, and cultural connections.
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>American Cafés:</strong>
+                    <a href="https://www.youtube.com/watch?v=Sf5767Huhdo">
+                        Underscored Explores: NYC Coffee Culture
+                    </a>
+                    — CNN Underscored.
+                </li>
+
+                <li>
+                    <strong>French Cafés:</strong>
+                    <a href="https://www.youtube.com/watch?v=5jQ5sdfT_10">
+                        Paris, France: Café Culture
+                    </a>
+                    — Rick Steves' Europe.
+                </li>
+
+                <li>
+                    <strong>Latin Cafés:</strong>
+                    <a href="https://www.youtube.com/watch?v=v2irY8zenxE">
+                        El Motor: Coffee and the Heart of Puerto Rico
+                    </a>
+                    — Library of Congress, filmmaker Russell Oliver.
+                </li>
+
+                <li>
+                    <strong>Kawaii Cafés:</strong>
+                    <a href="https://www.youtube.com/watch?v=JR-pntSZjfo">
+                        Reissue Cafe
+                    </a>
+                    — KCP NihonGO! / KCP International.
+                </li>
+
+            </ul>
+
+            <p>
+                Videos are embedded from their original publishers
+                and remain the property of their respective creators.
+            </p>
+
+        </section>
+
+        <!-- Photography credits -->
+
+        <section class="about-section" id="photography-credits">
+
+            <h2>Photography credits</h2>
+
+            <p>
+                Photographs are credited to their respective photographers,
+                businesses, and original publishers where known.
+                Some photographs illustrate café styles or products from
+                other locations of the same business.
+            </p>
+
+            <h3>Homepage photography</h3>
+
+            <ul>
+
+                <li>
+                    Main coffee photograph —
+                    <a href="https://www.pexels.com/photo/cup-of-coffee-with-roasted-beans-and-ground-coffee-on-wooden-table-18680337/">
+                        Tarek Shahin, Pexels
+                    </a>.
+                </li>
+
+                <li>
+                    American Cafés —
+                    <a href="https://www.pexels.com/photo/interior-of-a-modern-cafe-20442908/">
+                        Sarah O'Shea, Pexels
+                    </a>.
+                </li>
+
+                <li>
+                    French Cafés —
+                    <a href="https://www.pexels.com/photo/le-train-bleu-restaurant-in-gare-de-lyon-railway-station-in-paris-19235961/">
+                        Masood Aslami, Pexels
+                    </a>.
+                </li>
+
+                <li>
+                    Latin Cafés —
+                    <a href="https://www.pexels.com/photo/traditional-mexican-cafe-de-olla-with-ingredients-34567213/">
+                        Vintage Lenses, Pexels
+                    </a>.
+                </li>
+
+                <li>
+                    Kawaii Cafés —
+                    <a href="https://www.pexels.com/photo/pink-pattern-on-coffee-20190299/">
+                        Steve McCaul, Pexels
+                    </a>.
+                </li>
+
+            </ul>
+
+            <p>
+                Homepage photographs illustrate different café styles
+                and are available under the
+                <a href="https://www.pexels.com/license/">
+                    Pexels License
+                </a>.
+            </p>
+
+            <h3>American cafés</h3>
+
+            <ul>
+
+                <li>
+                    Joe Coffee latte art —
+                    <a href="https://m.media-amazon.com/images/I/6172dEVnyHL._SL1500_.jpg">
+                        Amazon product photography
+                    </a>.
+                </li>
+
+                <li>
+                    Think Coffee interior —
+                    <a href="https://www.yelp.com/biz/think-coffee-new-york-2">
+                        Yelp
+                    </a>.
+                </li>
+
+                <li>
+                    Irving Farm iced latte —
+                    <a href="https://order.toasttab.com/online/irving-farm-new-york-upper-west-side">
+                        Irving Farm Coffee ordering menu, Toast
+                    </a>.
+                    Upper West Side location.
+                </li>
+
+            </ul>
+
+            <h3>French cafés</h3>
+
+            <ul>
+
+                <li>
+                    Maman cookies —
+                    <a href="https://www.goldbelly.com/restaurants/maman">
+                        Goldbelly
+                    </a>.
+                </li>
+
+                <li>
+                    La Parisienne food and drinks —
+                    <a href="https://laparisiennenyc.com/">
+                        La Parisienne
+                    </a>.
+                </li>
+
+                <li>
+                    Angelina Paris interior —
+                    <a href="https://www.untappedcities.com/inside-angelina-paris-new-york-city-location/">
+                        Untapped New York
+                    </a>.
+                    Photograph by Michelle Young.
+                </li>
+
+                <li>
+                    Angelina Paris hot chocolate —
+                    <a href="https://www.theinfatuation.com/new-york/guides/the-best-hot-chocolate-in-nyc">
+                        The Infatuation
+                    </a>.
+                    Photograph by Kate Previte.
+                </li>
+
+            </ul>
+
+            <h3>Latin cafés</h3>
+
+            <ul>
+
+                <li>
+                    Café Colmado coffee and pastry —
+                    <a href="https://www.manololopez.com/about">
+                        Manolo López
+                    </a>.
+                </li>
+
+                <li>
+                    787 Coffee interior —
+                    <a href="https://www.787coffee.com/blog/brewing-happiness-at-787-coffee-on-7th-st-your-spot-for-new-yorks-finest-cup">
+                        787 Coffee
+                    </a>.
+                </li>
+
+                <li>
+                    Rossa Café illustrative coffee photograph —
+                    <a href="https://www.pexels.com/photo/traditional-mexican-cafe-de-olla-with-ingredients-34567213/">
+                        Vintage Lenses, Pexels
+                    </a>.
+                    Illustrates traditional Mexican coffee and was not
+                    photographed at Rossa Café.
+                </li>
+
+            </ul>
+
+            <h3>Kawaii cafés</h3>
+
+            <ul>
+
+                <li>
+                    Sweet Cats desserts and drinks —
+                    <a href="https://postmates.com/store/sweet-cats-cafe/S4L0jIoqXpy2GE7BNn0LwQ">
+                        Postmates
+                    </a>.
+                </li>
+
+                <li>
+                    Sweet Moment latte art —
+                    <a href="https://abc7ny.com/post/nyc-cafe-makes-the-cutest-coffee-drinks/3776575/">
+                        ABC7 New York
+                    </a>.
+                </li>
+
+                <li>
+                    Cha Cha Matcha interior —
+                    <a href="https://www.happycow.net/reviews/cha-cha-matcha-new-york-city-345167">
+                        HappyCow
+                    </a>.
+                </li>
+
+            </ul>
+
+            <p>
+                Third-party café photographs remain the property of their
+                respective rights holders. Source credits are provided,
+                although individual photographer names and reuse permissions
+                have not been confirmed for every image.
+            </p>
+
+        </section>
+
+        <!-- Interactive feature -->
+
+        <section class="about-section">
+
+            <h2>Interactive feature reference</h2>
+
+            <p>
+                The café directory filter was adapted from
+                <a href="https://openlab.bmcc.cuny.edu/mmp-240-info/interactive/filtering/">
+                    Professor Christopher Stein's filtering tutorial
+                </a>.
+            </p>
+
+            <p>
+                Visitors can filter the café directory by category
+                to discover coffee shops that match their interests.
+            </p>
+
+        </section>
+
+        <section class="about-section">
+
+            <h2>Let's discover NYC together!</h2>
+
+            <a class="button" href="explore.html">
+                Explore Cafés
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p class="footer-title">nyc café guide</p>
+            <p>&copy; 2026 Michelle Orengo</p>
+            <a href="about.html">About this project</a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
