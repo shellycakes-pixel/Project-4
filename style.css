@@ -1,4 +1,3 @@
-
 /* ==============================
    GLOBAL STYLES
    ============================== */
@@ -826,4 +825,37 @@ img.category-photo {
         text-align: center;
     }
 
+}
+
+
+/* ==============================
+   BACK TO ALL CAFÉS BUTTON
+   ============================== */
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background-color: #79513A;
+    color: #FFFFFF;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.back-link::before {
+    content: "←";
+    font-size: 1.3em;
+}
+
+.back-link:hover {
+    background-color: #6E4831;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.back-link:focus-visible {
+    outline: 3px solid #3E3028;
+    outline-offset: 4px;
 }
